@@ -22,7 +22,7 @@ With advanced expertise in **Power BI, SQL, Python, and Excel**, I specialize in
 ---
 
 ## 🔑 My Edge  
-What sets me apart is the ability to **bridge analytics with financial acumen**—turning numbers into actionable narratives for executives.  
+What sets me apart is the ability to **bridge analytics with financial acumen**turning numbers into actionable narratives for executives.  
 
 I design **dynamic dashboards, analyze KPIs, and shape performance strategies** with one clear goal:  
 👉 Helping businesses make smarter, data-driven decisions that create lasting impact.  
@@ -44,6 +44,6 @@ I design **dynamic dashboards, analyze KPIs, and shape performance strategies** 
 ---
 
 🌍 **Portfolio Website**: [victoronyedi.vercel.app](https://victoronyedi.vercel.app/)  
-📫 **Contact**: [Your Email Here]  
+📫 **Contact**: [mailto:victoronyedii@gmail.com)]  
 
 ⭐️ *Feel free to explore my repositories and connect with me!*
